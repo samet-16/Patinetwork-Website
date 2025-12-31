@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PatiNetwork - İyilik Ağı</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-deep-navy text-gray-100">
+    
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-deep-navy/80 backdrop-blur-lg border-b border-gray-800/50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex flex-wrap items-center justify-between gap-4 md:gap-6">
+                <!-- Logo -->
+                <div class="flex items-center flex-shrink-0"> 
+                   <img src="images/logo.png" alt="PatiNetwork Logo" class="h-24 w-auto -my-4 -mr-2 z-10 relative" >
+                   <span class="text-xl font-bold bg-gradient-to-r from-electric-blue to-neon-green bg-clip-text text-transparent">
+                    PatiNetwork
+                   </span>
+                </div>
+                
+                <!-- Navigation Links -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" id="home-link-desktop" class="text-gray-300 hover:text-neon-green transition-colors duration-300">
+                        Ana Sayfa
+                    </a>
+                    <a href="#nasil-calisir" class="text-gray-300 hover:text-neon-green transition-colors duration-300">
+                        Nasıl Çalışır?
+                    </a>
+                    <a href="#mama-kabi" class="text-gray-300 hover:text-neon-green transition-colors duration-300">
+                        Mama Kabı 
+                    </a>
+                    <a href="#tanitim" class="text-gray-300 hover:text-neon-green transition-colors duration-300">
+                        Tanıtım Filmi
+                    </a>
+                    <a href="#misyon-vizyon" class="text-gray-300 hover:text-neon-green transition-colors duration-300">
+                        Misyon & Vizyon
+                    </a>
+                    <a href="#sss" class="text-gray-300 hover:text-neon-green transition-colors duration-300">
+                        SSS
+                    </a>
+                </div>
+                
+                <!-- CTA Button -->
+                <button id="volunteer-btn" class="btn-glow-blue bg-neon-blue hover:bg-cyan-600 text-white font-semibold px-6 py-2.5 rounded-lg flex-shrink-0">
+                    Gönüllü Ol
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none flex-shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-4">
+                <a href="#" id="home-link-mobile" class="block text-gray-300 hover:text-neon-green transition-colors duration-300">
+                    Ana Sayfa
+                </a>
+                <a href="#nasil-calisir" class="block text-gray-300 hover:text-neon-green transition-colors duration-300">
+                    Nasıl Çalışır?
+                </a>
+                <a href="#mama-kabi" class="block text-gray-300 hover:text-neon-green transition-colors duration-300">
+                    Mama Kabı
+                </a>
+                <a href="#tanitim" class="block text-gray-300 hover:text-neon-green transition-colors duration-300">
+                    Tanıtım Filmi
+                </a>
+                <a href="#misyon-vizyon" class="block text-gray-300 hover:text-neon-green transition-colors duration-300">
+                    Misyon & Vizyon
+                </a>
+                <a href="#sss" class="block text-gray-300 hover:text-neon-green transition-colors duration-300">
+                    SSS
+                </a>
+            </div>
+        </nav>
+    </header>
+
+        <!-- Download Modal for Volunteer CTA -->
+        <div id="download-modal" class="download-modal">
+            <div id="download-overlay" class="login-overlay"></div>
+            <div class="login-container">
+                <button id="download-close" class="close-login-btn" aria-label="Kapat">×</button>
+                <h2 class="login-title">Uygulamayı İndir</h2>
+                <p class="forgot-description">Gönüllü olmak için uygulamayı indir.</p>
+                <div class="store-links">
+                    <a class="store-link store-apple" href="https://www.apple.com/tr/app-store/" target="_blank" rel="noopener" aria-label="App Store'dan indir">
+                        <img class="store-badge" src="https://cihanbuyukakkas.com/wp-content/uploads/2021/04/App-Store-hemen-indir-button-logo-icon-transparan-PNG-gorseli.png" alt="Hemen indirin: App Store" loading="lazy">
+                    </a>
+                    <a class="store-link store-google" href="https://play.google.com/store" target="_blank" rel="noopener" aria-label="Google Play'den indir">
+                        <img class="store-badge" src="https://cihanbuyukakkas.com/wp-content/uploads/2021/04/Google-Play-hemen-indir-button-logo-icon-transparan-PNG-gorseli.png" alt="Google Play'den indir" loading="lazy">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    <!-- Hero Section -->
+    <section class="circuit-bg min-h-screen flex items-center justify-center relative pt-20 overflow-hidden">
+        
+        <!-- Enhanced Grid Overlay -->
+        <div class="hero-grid-overlay"></div>
+        
+        <!-- Animated Glow Dots -->
+        <div class="glow-dot glow-dot-blue" style="top: 20%; left: 15%;"></div>
+        <div class="glow-dot glow-dot-green" style="top: 30%; right: 20%;"></div>
+        <div class="glow-dot glow-dot-blue" style="bottom: 25%; left: 25%;"></div>
+        <div class="glow-dot glow-dot-green" style="bottom: 35%; right: 15%;"></div>
+        
+        <!-- FUTURISTIC CORE: Pati + Heart + IoT Network -->
+        <div class="hero-core-container">
+            <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <!-- Gradient Definitions -->
+                    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#00B4D8;stop-opacity:1" />
+                        <stop offset="50%" style="stop-color:#00D9FF;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#00FF94;stop-opacity:1" />
+                    </linearGradient>
+                    <radialGradient id="glowGrad">
+                        <stop offset="0%" style="stop-color:#00D9FF;stop-opacity:0.8" />
+                        <stop offset="100%" style="stop-color:#00B4D8;stop-opacity:0" />
+                    </radialGradient>
+                    
+                    <!-- Motion Path for Data Packets -->
+                    <path id="path1" d="M 250 250 L 400 150" fill="none" />
+                    <path id="path2" d="M 250 250 L 450 250" fill="none" />
+                    <path id="path3" d="M 250 250 L 400 350" fill="none" />
+                    <path id="path4" d="M 250 250 L 100 150" fill="none" />
+                    <path id="path5" d="M 250 250 L 50 250" fill="none" />
+                    <path id="path6" d="M 250 250 L 100 350" fill="none" />
+                </defs>
+                
+                <!-- Background Glow -->
+                <circle cx="250" cy="250" r="150" fill="url(#glowGrad)" opacity="0.3" />
+                
+                <!-- Energy Lines (Connections to Feed Stations) -->
+                <g opacity="0.6">
+                    <line class="energy-line" x1="250" y1="250" x2="400" y2="150" stroke="url(#coreGrad)" stroke-width="2" style="animation-delay: 0s" />
+                    <line class="energy-line" x1="250" y1="250" x2="450" y2="250" stroke="url(#coreGrad)" stroke-width="2" style="animation-delay: 0.3s" />
+                    <line class="energy-line" x1="250" y1="250" x2="400" y2="350" stroke="url(#coreGrad)" stroke-width="2" style="animation-delay: 0.6s" />
+                    <line class="energy-line" x1="250" y1="250" x2="100" y2="150" stroke="url(#coreGrad)" stroke-width="2" style="animation-delay: 0.9s" />
+                    <line class="energy-line" x1="250" y1="250" x2="50" y2="250" stroke="url(#coreGrad)" stroke-width="2" style="animation-delay: 1.2s" />
+                    <line class="energy-line" x1="250" y1="250" x2="100" y2="350" stroke="url(#coreGrad)" stroke-width="2" style="animation-delay: 1.5s" />
+                </g>
+                
+                <!-- Node Points (Smart Feeding Stations) -->
+                <circle class="node-point" cx="400" cy="150" r="5" fill="#00FF94" style="animation-delay: 0s" />
+                <circle class="node-point" cx="450" cy="250" r="5" fill="#00B4D8" style="animation-delay: 0.3s" />
+                <circle class="node-point" cx="400" cy="350" r="5" fill="#00FF94" style="animation-delay: 0.6s" />
+                <circle class="node-point" cx="100" cy="150" r="5" fill="#00D9FF" style="animation-delay: 0.9s" />
+                <circle class="node-point" cx="50" cy="250" r="5" fill="#00FF94" style="animation-delay: 1.2s" />
+                <circle class="node-point" cx="100" cy="350" r="5" fill="#00B4D8" style="animation-delay: 1.5s" />
+                
+                <!-- Data Packets (Moving along energy lines) -->
+                <circle r="3" fill="#00D9FF" opacity="0.9">
+                    <animateMotion dur="4s" repeatCount="indefinite" path="M 250 250 L 400 150" />
+                </circle>
+                <circle r="3" fill="#00FF94" opacity="0.9">
+                    <animateMotion dur="4s" repeatCount="indefinite" begin="0.5s" path="M 250 250 L 450 250" />
+                </circle>
+                <circle r="3" fill="#00B4D8" opacity="0.9">
+                    <animateMotion dur="4s" repeatCount="indefinite" begin="1s" path="M 250 250 L 400 350" />
+                </circle>
+                <circle r="3" fill="#00D9FF" opacity="0.9">
+                    <animateMotion dur="4s" repeatCount="indefinite" begin="1.5s" path="M 250 250 L 100 150" />
+                </circle>
+                <circle r="3" fill="#00FF94" opacity="0.9">
+                    <animateMotion dur="4s" repeatCount="indefinite" begin="2s" path="M 250 250 L 50 250" />
+                </circle>
+                <circle r="3" fill="#00B4D8" opacity="0.9">
+                    <animateMotion dur="4s" repeatCount="indefinite" begin="2.5s" path="M 250 250 L 100 350" />
+                </circle>
+                
+                <!-- Central Core: Paw + Heart Fusion -->
+                <g class="pati-core">
+                    <!-- Outer Circuit Ring -->
+                    <circle cx="250" cy="250" r="80" fill="none" stroke="url(#coreGrad)" stroke-width="2" opacity="0.4" stroke-dasharray="5,5" />
+                    <circle cx="250" cy="250" r="70" fill="none" stroke="url(#coreGrad)" stroke-width="1.5" opacity="0.3" />
+                    
+                    <!-- Heart Shape (Base) -->
+                    <path d="M 250 280 
+                             C 250 270, 240 260, 230 260
+                             C 215 260, 210 270, 210 280
+                             C 210 295, 230 310, 250 325
+                             C 270 310, 290 295, 290 280
+                             C 290 270, 285 260, 270 260
+                             C 260 260, 250 270, 250 280 Z" 
+                          fill="url(#coreGrad)" opacity="0.3" />
+                    
+                    <!-- Paw Print Center (Stylized) -->
+                    <!-- Main Pad -->
+                    <ellipse cx="250" cy="245" rx="25" ry="20" fill="url(#coreGrad)" opacity="0.8" />
+                    
+                    <!-- Toe Pads (4 small circles) -->
+                    <circle cx="235" cy="225" r="8" fill="url(#coreGrad)" opacity="0.7" />
+                    <circle cx="255" cy="220" r="8" fill="url(#coreGrad)" opacity="0.7" />
+                    <circle cx="265" cy="235" r="8" fill="url(#coreGrad)" opacity="0.7" />
+                    <circle cx="225" cy="235" r="7" fill="url(#coreGrad)" opacity="0.7" />
+                    
+                    <!-- Tech Circuit Lines through center -->
+                    <line x1="220" y1="250" x2="280" y2="250" stroke="#00D9FF" stroke-width="1" opacity="0.6" />
+                    <line x1="250" y1="220" x2="250" y2="270" stroke="#00FF94" stroke-width="1" opacity="0.6" />
+                    
+                    <!-- Data Node Points on Core -->
+                    <circle cx="235" cy="250" r="2" fill="#00FF94" opacity="0.9" />
+                    <circle cx="265" cy="250" r="2" fill="#00B4D8" opacity="0.9" />
+                    <circle cx="250" cy="235" r="2" fill="#00D9FF" opacity="0.9" />
+                    <circle cx="250" cy="265" r="2" fill="#00FF94" opacity="0.9" />
+                </g>
+                
+                <!-- Orbiting Tech Particles -->
+                <g opacity="0.7">
+                    <circle r="3" fill="#00D9FF">
+                        <animateTransform attributeName="transform" type="rotate" from="0 250 250" to="360 250 250" dur="6s" repeatCount="indefinite" />
+                        <animate attributeName="cx" values="250;350;250" dur="6s" repeatCount="indefinite" />
+                        <animate attributeName="cy" values="250;250;250" dur="6s" repeatCount="indefinite" />
+                    </circle>
+                    <circle r="3" fill="#00FF94">
+                        <animateTransform attributeName="transform" type="rotate" from="120 250 250" to="480 250 250" dur="6s" repeatCount="indefinite" />
+                        <animate attributeName="cx" values="250;350;250" dur="6s" repeatCount="indefinite" />
+                        <animate attributeName="cy" values="250;250;250" dur="6s" repeatCount="indefinite" />
+                    </circle>
+                    <circle r="3" fill="#00B4D8">
+                        <animateTransform attributeName="transform" type="rotate" from="240 250 250" to="600 250 250" dur="6s" repeatCount="indefinite" />
+                        <animate attributeName="cx" values="250;350;250" dur="6s" repeatCount="indefinite" />
+                        <animate attributeName="cy" values="250;250;250" dur="6s" repeatCount="indefinite" />
+                    </circle>
+                </g>
+            </svg>
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <!-- Main Heading -->
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    <span class="text-white">Yolun Düşerse,</span>
+                    <br>
+                    <span class="neon-text-blue text-neon-blue">İyilik Bırak</span>
+                </h1>
+                
+                <!-- Subheading -->
+                <p class="text-xl md:text-2xl text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed">
+                    Sokak hayvanlarının beslenme ihtiyacını 
+                    <span class="text-neon-green font-semibold">IoT</span> ile yönetin.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#nasil-calisir" class="border-2 border-neon-green text-neon-green hover:bg-neon-green hover:text-deep-navy font-semibold px-8 py-4 rounded-lg text-lg transition-all duration-300">
+                        Nasıl Çalışır?
+                    </a>
+                </div>
+                
+                <!-- Stats -->
+                <div class="grid grid-cols-3 gap-8 mt-20 max-w-3xl mx-auto">
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-neon-blue mb-2">250+</div>
+                        <div class="text-gray-400 text-sm">Aktif Besleme Noktası</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-neon-green mb-2">12K+</div>
+                        <div class="text-gray-400 text-sm">Beslenen Hayvan</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-electric-blue mb-2">850+</div>
+                        <div class="text-gray-400 text-sm">Gönüllü</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-neon-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Grid (Bento Grid) -->
+    <section id="nasil-calisir" class="bg-dark-slate py-20 px-6 scroll-mt-16 md:scroll-mt-24">
+        <div class="container mx-auto max-w-7xl">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                    Teknoloji ile <span class="text-neon-blue">İyilik</span>
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    IoT destekli akıllı besleme istasyonlarımızla sokak hayvanlarına ulaşmak artık çok kolay
+                </p>
+            </div>
+
+            <!-- Bento Grid Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 auto-rows-fr items-stretch gap-6">
+                
+                <!-- Card 1: Gerçek Zamanlı Harita (Large) -->
+                <div class="lg:col-span-2 lg:row-span-2 bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-2xl p-8 hover:border-neon-blue hover:shadow-xl hover:shadow-neon-blue/20 transition-all duration-500 group cursor-pointer">
+                    <div class="flex flex-col h-full">
+                        <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-neon-blue transition-colors">
+                            Gerçek Zamanlı Harita
+                        </h3>
+                        <p class="text-gray-400 text-lg">
+                            Tüm besleme istasyonlarının konumunu ve doluluk oranlarını anlık olarak harita üzerinde izleyin.
+                        </p>
+                        <div class="flex items-center gap-4 text-sm mt-2">
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 bg-neon-green rounded-full animate-pulse"></div>
+                                <span class="text-gray-500">Canlı Veri</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 bg-electric-blue rounded-full"></div>
+                                <span class="text-gray-500">GPS Takip</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Akıllı Bildirimler -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-2xl p-6 hover:border-neon-green hover:shadow-xl hover:shadow-neon-green/20 transition-all duration-500 group cursor-pointer">
+                    <div class="w-14 h-14 bg-neon-green/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-neon-green/20 transition-colors">
+                        <svg class="w-7 h-7 text-neon-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-neon-green transition-colors">
+                        Akıllı Bildirimler
+                    </h3>
+                    <p class="text-gray-400 text-sm">
+                        Besleme kabı boşaldığında anında bildirim alın ve yakınınızdaki hayvanları beslemeye gidin.
+                    </p>
+                </div>
+
+                <!-- Card 3: Kedi/Köpek Ayrımı -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-2xl p-6 hover:border-electric-blue hover:shadow-xl hover:shadow-electric-blue/20 transition-all duration-500 group cursor-pointer">
+                    <div class="flex gap-3 mb-4">
+                        <div class="w-14 h-14 bg-electric-blue/10 rounded-xl flex items-center justify-center group-hover:bg-electric-blue/20 transition-colors">
+                            <img src="images/cat.png" alt="Kedi" class="w-full h-full object-contain p-2">
+                        </div>
+                        <div class="w-14 h-14 bg-electric-blue/10 rounded-xl flex items-center justify-center group-hover:bg-electric-blue/20 transition-colors">
+                            <img src="images/dog.png" alt="Köpek" class="w-full h-full object-contain p-2">
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-electric-blue transition-colors">
+                        Kedi/Köpek Ayrımı
+                    </h3>
+                    <p class="text-gray-400 text-sm">
+                        Mama kapları üzerinde bulunan emojiler sayesinde doğru mama türü kullanılır. Kediler için kedi, köpekler için köpek maması.
+                    </p>
+                </div>
+
+                <!-- Card 4: Oyunlaştırma -->
+                <div class="lg:col-span-2 bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-2xl p-6 hover:border-neon-green hover:shadow-xl hover:shadow-neon-green/20 transition-all duration-500 group cursor-pointer">
+                    <div class="flex items-start gap-6">
+                        <div class="w-14 h-14 bg-neon-green/10 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:bg-neon-green/20 transition-colors">
+                            <svg class="w-7 h-7 text-neon-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                            </svg>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-neon-green transition-colors">
+                                Oyunlaştırma Sistemi
+                            </h3>
+                            <p class="text-gray-400 text-sm mb-4">
+                                Her besleme için puan kazanın, rozetler toplayın ve liderlik tablosunda yükselın. İyilik yapmak hiç bu kadar eğlenceli olmamıştı!
+                            </p>
+                            <div class="flex gap-3">
+                                <span class="px-3 py-1 bg-neon-green/10 border border-neon-green/30 rounded-full text-neon-green text-xs font-semibold">
+                                    🏆 Liderlik
+                                </span>
+                                <span class="px-3 py-1 bg-electric-blue/10 border border-electric-blue/30 rounded-full text-electric-blue text-xs font-semibold">
+                                    ⭐ Rozetler
+                                </span>
+                                <span class="px-3 py-1 bg-neon-blue/10 border border-neon-blue/30 rounded-full text-neon-blue text-xs font-semibold">
+                                    💎 Ödüller
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Kurumsal KSS -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-2xl p-6 hover:border-neon-blue hover:shadow-xl hover:shadow-neon-blue/20 transition-all duration-500 group cursor-pointer">
+                    <div class="w-14 h-14 bg-neon-blue/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-neon-blue/20 transition-colors">
+                        <svg class="w-7 h-7 text-neon-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-neon-blue transition-colors">
+                        Kurumsal KSS
+                    </h3>
+                    <p class="text-gray-400 text-sm">
+                        Markanızın adına besleme istasyonu sponsorluğu yapın. Sosyal sorumluluk projelerinize teknoloji katın.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Akıllı Mama Kabı Tanıtımı -->
+    <section id="mama-kabi" class="bg-gradient-to-b from-dark-slate to-deep-navy py-20 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Ürün Görseli -->
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-neon-blue/20 to-neon-green/20 rounded-3xl blur-3xl"></div>
+                    <div class="relative bg-dark-slate/50 backdrop-blur-sm border-2 border-gray-800 rounded-3xl p-8 hover:border-neon-blue transition-all duration-500">
+                        <img 
+                            src="images/mama-kabi.jpeg" 
+                            alt="PatiNetwork Akıllı Mama Kabı" 
+                            class="w-full h-auto rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-500"
+                        />
+                        <!-- Floating Tech Badge -->
+                        <div class="absolute -top-4 -right-4 bg-gradient-to-br from-neon-blue to-electric-blue text-white px-6 py-3 rounded-full font-bold shadow-lg animate-pulse">
+                            IoT Destekli
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ürün Açıklaması -->
+                <div class="space-y-6">
+                    <div>
+                        <p class="text-sm uppercase tracking-[0.3em] text-electric-blue mb-3">Teknoloji</p>
+                        <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                            Akıllı Mama <span class="text-neon-green">Kabı</span>
+                        </h2>
+                        <p class="text-xl text-gray-400 leading-relaxed">
+                            IoT sensörleri ile donatılmış, gerçek zamanlı izleme ve analiz yapabilen yeni nesil besleme istasyonu.
+                        </p>
+                    </div>
+
+                    <!-- Özellikler -->
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 bg-dark-slate/30 rounded-xl border border-gray-800 hover:border-neon-blue transition-colors">
+                            <div class="w-12 h-12 bg-neon-blue/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-neon-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold mb-1">Gerçek Zamanlı İzleme</h4>
+                                <p class="text-gray-400 text-sm">Mama doluluk seviyesi ve tüketim istatistikleri anlık olarak takip edilir.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 bg-dark-slate/30 rounded-xl border border-gray-800 hover:border-neon-green transition-colors">
+                            <div class="w-12 h-12 bg-neon-green/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-neon-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold mb-1">Hava Koşullarına Dayanıklı</h4>
+                                <p class="text-gray-400 text-sm">IP65 su geçirmezlik standardı, her mevsim güvenle kullanım.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 bg-dark-slate/30 rounded-xl border border-gray-800 hover:border-electric-blue transition-colors">
+                            <div class="w-12 h-12 bg-electric-blue/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-electric-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold mb-1">Mobil Uygulama Entegrasyonu</h4>
+                                <p class="text-gray-400 text-sm">iOS ve Android uygulamalarından anlık bildirim ve kontrol imkanı.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 bg-dark-slate/30 rounded-xl border border-gray-800 hover:border-neon-green transition-colors">
+                            <div class="w-12 h-12 bg-neon-green/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-neon-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold mb-1">GPS Lokasyon Takibi</h4>
+                                <p class="text-gray-400 text-sm">Her kabın konumu harita üzerinde işaretlenir, kolay erişim sağlanır.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Tanıtım Videosu -->
+    <section id="tanitim" class="bg-deep-navy py-20 px-6 border-t border-b border-gray-800">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-12">
+                <p class="text-sm uppercase tracking-[0.3em] text-electric-blue mb-3">İzle</p>
+                <h2 class="text-4xl md:text-5xl font-bold text-white">Tanıtım Videomuz</h2>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto">PatiNetwork'un akıllı besleme ekosistemini 90 saniyede tanıyın. Gönüllüler, iş ortakları ve yerel yönetimler için nasıl işlediğini görün.</p>
+            </div>
+
+            <div class="promo-video-wrapper relative rounded-3xl overflow-hidden">
+                <div class="promo-video-glow"></div>
+                <div class="relative bg-dark-slate/80 border border-gray-800 rounded-3xl backdrop-blur-sm shadow-2xl">
+                    <video class="w-full h-full rounded-3xl video-frame" controls controlsList="nodownload" preload="metadata" playsinline oncontextmenu="return false;">
+                        <source src="videos/tanitim.mp4" type="video/mp4">
+                        Tarayiciniz video etiketini desteklemiyor.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Misyon & Vizyon -->
+    <section id="misyon-vizyon" class="mission-vision relative py-20 px-6 overflow-hidden border-t border-b border-gray-800">
+        <div class="mission-vision-overlay"></div>
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="text-center mb-12">
+                <p class="text-sm uppercase tracking-[0.3em] text-neon-green mb-3">Hakkımızda</p>
+                <h2 class="text-4xl md:text-5xl font-bold text-white">Misyonumuz ve Vizyonumuz</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 items-stretch gap-10">
+                <div class="mv-card">
+                    <h3 class="text-2xl font-bold text-white mb-4">Misyonumuz</h3>
+                    <p class="text-gray-300 leading-relaxed text-lg">
+                        Akıllı teknolojilerle hayvanseverler, yerel yönetimler ve özel sektörü ortak platformda buluşturmak. Sokak hayvanlarının beslenme ihtiyacını organize, verimli ve sürdürülebilir bir şekilde karşılayan şeffaf ekosistem oluşturmak.
+                    </p>
+                </div>
+
+                <div class="mv-card">
+                    <h3 class="text-2xl font-bold text-white mb-4">Vizyonumuz</h3>
+                    <p class="text-gray-300 leading-relaxed text-lg">
+                        <span class="text-electric-blue font-semibold">Türkiye</span> ve tüm coğrafyalarda sokak hayvanlarının refahını teknolojinin gücüyle güvence altına alan öncü platform olmak. Hiçbir canlının açlık endişesi taşımadığı akıllı şehirler oluşturulmasına liderlik etmek.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Stats Ticker -->
+    <section class="ticker-section py-4 overflow-hidden">
+        <div class="ticker-wrapper">
+            <div class="ticker-content">
+                <!-- First Set -->
+                <div class="ticker-item">
+                    <span class="text-neon-blue font-bold">⚡ Aktif Kap:</span>
+                    <span class="text-white">%65</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="text-neon-green font-bold">🐾 Doyurulan Can:</span>
+                    <span class="text-white">12000+</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="text-electric-blue font-bold">📍 Aktif Nokta:</span>
+                    <span class="text-white">250+</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="text-neon-blue font-bold">👥 Gönüllü:</span>
+                    <span class="text-white">850+</span>
+                </div>
+                
+                <!-- Duplicate for seamless loop -->
+                <div class="ticker-item">
+                    <span class="text-neon-blue font-bold">⚡ Aktif Kap:</span>
+                    <span class="text-white">%65</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="text-neon-green font-bold">🐾 Doyurulan Can:</span>
+                    <span class="text-white">12000+</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="text-electric-blue font-bold">📍 Aktif Nokta:</span>
+                    <span class="text-white">250+</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="text-neon-blue font-bold">👥 Gönüllü:</span>
+                    <span class="text-white">850+</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SSS (Sıkça Sorulan Sorular) Section -->
+    <section id="sss" class="bg-dark-slate py-20 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                    Sıkça Sorulan <span class="text-neon-green">Sorular</span>
+                </h2>
+                <p class="text-gray-400 text-lg">
+                    PatiNetwork hakkında merak ettikleriniz
+                </p>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="space-y-4">
+                
+                <!-- FAQ Item 1 -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-xl overflow-hidden hover:border-neon-blue/50 transition-all duration-300">
+                    <button class="faq-button w-full px-6 py-4 flex items-center justify-between text-left hover:bg-deep-navy/50 transition-colors duration-300" onclick="toggleFAQ(this)">
+                        <span class="text-white font-semibold text-lg flex items-center gap-3">
+                            <span class="text-neon-blue">❓</span>
+                            PatiNetwork nedir?
+                        </span>
+                        <svg class="w-6 h-6 text-neon-green transition-transform duration-300 faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-400 leading-relaxed">
+                            PatiNetwork, IoT teknolojisini kullanarak sokak hayvanlarının beslenme ihtiyacını yönetmeyi kolaylaştıran bir platformdur. Akıllı besleme istasyonları aracılığıyla hayvanlar düzenli olarak beslenebilir ve gönüllüler bu süreçte yer alabilir.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-xl overflow-hidden hover:border-neon-green/50 transition-all duration-300">
+                    <button class="faq-button w-full px-6 py-4 flex items-center justify-between text-left hover:bg-deep-navy/50 transition-colors duration-300" onclick="toggleFAQ(this)">
+                        <span class="text-white font-semibold text-lg flex items-center gap-3">
+                            <span class="text-neon-green">🐾</span>
+                            Nasıl gönüllü olabilirim?
+                        </span>
+                        <svg class="w-6 h-6 text-neon-green transition-transform duration-300 faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-400 leading-relaxed">
+                            "Gönüllü Ol" butonuna tıklayarak uygulamamızı indirebilirsiniz. Uygulamayı indirdikten sonra, size en yakın besleme istasyonlarına erişim sağlayacak ve hayvanları beslemek için bildirim alacaksınız. İyi niyetin ve sorumluluk duygusunun yeterli olduğu bir platform olduğumuz için, ek sertifikalar vs. gerekmemektedir.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-xl overflow-hidden hover:border-neon-blue/50 transition-all duration-300">
+                    <button class="faq-button w-full px-6 py-4 flex items-center justify-between text-left hover:bg-deep-navy/50 transition-colors duration-300" onclick="toggleFAQ(this)">
+                        <span class="text-white font-semibold text-lg flex items-center gap-3">
+                            <span class="text-neon-blue">🏆</span>
+                            Oyunlaştırma sistemi nedir?
+                        </span>
+                        <svg class="w-6 h-6 text-neon-green transition-transform duration-300 faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-400 leading-relaxed">
+                            Her beslenme aksiyonu için puan kazanırsınız. Bu puanlarla rozetler toplayabilir, liderlik tablosunda yükselme imkânı elde edebilirsiniz. Ayda en aktif gönüllülere özel ödüller ve anma sertifikaları verilir. Böylece hayvan sevgisini eğlenceli bir şekilde paylaşabilirsiniz.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-xl overflow-hidden hover:border-neon-green/50 transition-all duration-300">
+                    <button class="faq-button w-full px-6 py-4 flex items-center justify-between text-left hover:bg-deep-navy/50 transition-colors duration-300" onclick="toggleFAQ(this)">
+                        <span class="text-white font-semibold text-lg flex items-center gap-3">
+                            <span class="text-neon-green">📱</span>
+                            Mobil uygulama var mı?
+                        </span>
+                        <svg class="w-6 h-6 text-neon-green transition-transform duration-300 faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-400 leading-relaxed">
+                            Evet! PatiNetwork'ün iOS ve Android uygulamaları bulunmaktadır. Uygulama sayesinde gerçek zamanlı bildirimler alabilir, haritada aktif istasyonları görebilir ve beslenme geçmişinizi takip edebilirsiniz. App Store ve Google Play'den indirebilirsiniz.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-xl overflow-hidden hover:border-electric-blue/50 transition-all duration-300">
+                    <button class="faq-button w-full px-6 py-4 flex items-center justify-between text-left hover:bg-deep-navy/50 transition-colors duration-300" onclick="toggleFAQ(this)">
+                        <span class="text-white font-semibold text-lg flex items-center gap-3">
+                            <span class="text-electric-blue">💰</span>
+                            Ücretli bir hizmet mi?
+                        </span>
+                        <svg class="w-6 h-6 text-neon-green transition-transform duration-300 faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-400 leading-relaxed">
+                            Hayır! PatiNetwork tamamen ücretsiz ve kar amaçsız bir platformdur. Gönüllülüğün ruh halini yaşatmaya inanıyoruz. İstasyonların bakım ve mama maliyetleri, bağışçılar ve kurumsal sponsorluklardan karşılanmaktadır.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-xl overflow-hidden hover:border-neon-blue/50 transition-all duration-300">
+                    <button class="faq-button w-full px-6 py-4 flex items-center justify-between text-left hover:bg-deep-navy/50 transition-colors duration-300" onclick="toggleFAQ(this)">
+                        <span class="text-white font-semibold text-lg flex items-center gap-3">
+                            <span class="text-neon-blue">🏢</span>
+                            İşletmelerim için sponsorluk var mı?
+                        </span>
+                        <svg class="w-6 h-6 text-neon-green transition-transform duration-300 faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-400 leading-relaxed">
+                            Kesinlikle! Kurumsal KSS projesi olarak PatiNetwork ile ortaklık kurabilirsiniz. Markanızın adına bir veya birden fazla besleme istasyonu sponsorluğu yapabilir, sosyal medyada bu çalışmalarınızı paylaşabilirsiniz. Detaylar için bizimle iletişime geçin.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 7 -->
+                <div class="bg-gradient-to-br from-dark-slate to-deep-navy border border-gray-800 rounded-xl overflow-hidden hover:border-neon-green/50 transition-all duration-300">
+                    <button class="faq-button w-full px-6 py-4 flex items-center justify-between text-left hover:bg-deep-navy/50 transition-colors duration-300" onclick="toggleFAQ(this)">
+                        <span class="text-white font-semibold text-lg flex items-center gap-3">
+                            <span class="text-neon-green">🛡️</span>
+                            Verilerin güvenliği nasıl sağlanır?
+                        </span>
+                        <svg class="w-6 h-6 text-neon-green transition-transform duration-300 faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-400 leading-relaxed">
+                            Kişisel verileriniz şifreli ve güvenli sunucularda saklanır. PatiNetwork, KVKK ve GDPR standartlarına tam uyum sağlamaktadır. Konumsal verileriniz (sadece aktif istasyonlar yakınında olmadıkça) asla üçüncü taraflarla paylaşılmaz.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="yorumlar" class="bg-deep-navy py-20 px-6 border-t border-gray-800">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-12">
+                <p class="text-sm uppercase tracking-[0.3em] text-electric-blue mb-3">Yorumlar</p>
+                <h2 class="text-4xl md:text-5xl font-bold text-white">Kullanıcı Yorumları</h2>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto">PatiNetwork topluluğundan gelen gerçek deneyimler ve geri bildirimler.</p>
+            </div>
+
+            <!-- Testimonials Ticker Row -->
+            <div class="testimonials-ticker">
+                <div class="testimonials-track gap-6">
+                    <!-- Set A -->
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-neon-green/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Elif K.</p>
+                                    <p class="text-gray-400 text-sm">Gönüllü</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.8/5</span>
+                            </div>
+                            <p class="text-gray-300">Mahallemizdeki canlar artık aç kalmıyor. PatiNetwork ile düzenli besleme yapmak çok kolaylaştı.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-electric-blue/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Mert Y.</p>
+                                    <p class="text-gray-400 text-sm">Hayvansever</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.6/5</span>
+                            </div>
+                            <p class="text-gray-300">Teknolojinin iyilik için kullanılması harika. Bildirimlerle istasyonları takip etmek çok pratik.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-neon-green/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Ayşe D.</p>
+                                    <p class="text-gray-400 text-sm">Yerel İşyeri Sahibi</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.9/5</span>
+                            </div>
+                            <p class="text-gray-300">İş yerimizin önündeki istasyon sayesinde çevremizde fark oluşturuyoruz. Bağışlarla desteklemek kolay.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-electric-blue/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Burak S.</p>
+                                    <p class="text-gray-400 text-sm">Belediye Yetkilisi</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.7/5</span>
+                            </div>
+                            <p class="text-gray-300">Yerel yönetim ile koordinasyon kolaylaştı; istasyon durumları anlık görülebiliyor.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items_center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-neon-green/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Zeynep T.</p>
+                                    <p class="text-gray-400 text_sm">Sponsor</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-300">Bağışların etkisini gerçek zamanlı görmek çok motive edici.</p>
+                        </div>
+                    </div>
+
+                    <!-- Set B (duplicate for seamless loop) -->
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-neon-green/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Elif K.</p>
+                                    <p class="text-gray-400 text-sm">Gönüllü</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.8/5</span>
+                            </div>
+                            <p class="text-gray-300">Mahallemizdeki canlar artık aç kalmıyor. PatiNetwork ile düzenli besleme yapmak çok kolaylaştı.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-electric-blue/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Mert Y.</p>
+                                    <p class="text-gray-400 text-sm">Hayvansever</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.6/5</span>
+                            </div>
+                            <p class="text-gray-300">Teknolojinin iyilik için kullanılması harika. Bildirimlerle istasyonları takip etmek çok pratik.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex_col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-neon-green/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Ayşe D.</p>
+                                    <p class="text-gray-400 text_sm">Yerel İşyeri Sahibi</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.9/5</span>
+                            </div>
+                            <p class="text-gray-300">İş yerimizin önündeki istasyon sayesinde çevremizde fark yaratıyoruz. Bağışlarla desteklemek kolay.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify_center ring-2 ring-offset-2 ring-offset-deep-navy ring-electric-blue/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Burak S.</p>
+                                    <p class="text-gray-400 text-sm">Belediye Yetkilisi</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.7/5</span>
+                            </div>
+                            <p class="text-gray-300">Yerel yönetim ile koordinasyon kolaylaştı; istasyon durumları anlık görülebiliyor.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item p-[1px] rounded-2xl bg-gradient-to-r from-electric-blue to-neon-green">
+                        <div class="bg-dark-slate/60 backdrop-blur-md rounded-2xl border border-gray-800 p-6 h-full flex flex-col">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-dark-slate border border-gray-700 flex items-center justify-center ring-2 ring-offset-2 ring-offset-deep-navy ring-neon-green/50">
+                                    <svg class="w-6 h-6 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A7 7 0 0112 15a7 7 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold">Zeynep T.</p>
+                                    <p class="text-gray-400 text-sm">Sponsor</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-yellow-400 mr-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                    <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.788 1.402 8.173L12 18.896 4.664 23.172l1.402-8.173L.132 9.211l8.2-1.193z"/></svg>
+                                </div>
+                                <span class="text-gray-400 text-sm">4.5/5</span>
+                            </div>
+                            <p class="text-gray-300">Bağışların etkisini gerçek zamanlı görmek çok motive edici.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="py-20 relative overflow-hidden">
+    
+    <div class="container mx-auto px-4 relative z-10">
+        <!-- Section Header -->
+        <div class="text-center mb-12">
+            <p class="text-sm uppercase tracking-[0.3em] text-electric-blue mb-3">İletişim</p>
+            <h2 class="text-4xl md:text-5xl font-bold text-white">Sesini Duyur</h2>
+        </div>
+
+        <div class="max-w-4xl mx-auto bg-gray-900/80 backdrop-blur-md border border-gray-700 rounded-2xl shadow-2xl p-8 md:p-12">
+            
+            <div class="text-center mb-10">
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-4">
+                    <span class="bg-gradient-to-r from-electric-blue to-neon-green bg-clip-text text-transparent">İyiliği Büyüt</span>
+                </h3>
+                <p class="text-gray-400">
+                    Mama kabı boş mu? Bir arıza mı fark ettin? Yoksa sadece teşekkür mü etmek istiyorsun? Bize yaz.
+                </p>
+            </div>
+
+            <form id="contactForm" class="space-y-6">
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-2">Adın Soyadın</label>
+                        <input type="text" name="name" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-green transition-colors" placeholder="Örn: Ahmet Yılmaz">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-2">E-posta Adresin</label>
+                        <input type="email" name="email" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-green transition-colors" placeholder="ornek@email.com">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Konu</label>
+                    <select name="topic" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-green transition-colors appearance-none">
+                        <option>Mama Kabı Bildirimi (Boş/Arızalı)</option>
+                        <option>Öneri ve İstek</option>
+                        <option>Gönüllülük Başvurusu</option>
+                        <option>Diğer</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Mesajın</label>
+                    <textarea name="message" rows="4" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-green transition-colors" placeholder="Lütfen detayları buraya yaz..."></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-lg bg-gradient-to-r from-electric-blue to-neon-green text-black font-bold text-lg hover:opacity-90 transition-opacity transform active:scale-95 shadow-[0_0_20px_rgba(57,255,20,0.3)]">
+                    Mesajı Gönder 🚀
+                </button>
+
+            </form>
+        </div>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-deep-navy to-black text-gray-400 pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                
+                <!-- Brand Column -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-0">
+    
+    <img 
+        src="images/logo.png" 
+        alt="PatiNetwork Logo" 
+        /* 1. h-24: Logo büyük kalsın.
+           2. w-auto: Genişlik serbest.
+           3. -mr-6: BURASI ÖNEMLİ. Resmi sağa doğru 24px (6 birim) içeri ittik. 
+              Eğer hala uzaksa -mr-8 yapabilirsin.
+        */
+        class="h-24 w-auto rounded-lg object-contain -mr-4 z-10 relative" 
+    />
+    
+    <span class="text-xl font-bold bg-gradient-to-r from-electric-blue to-neon-green bg-clip-text text-transparent">
+        PatiNetwork
+    </span>
+    
+</div>
+                    <p class="text-gray-500 mb-6 max-w-md">
+                        IoT teknolojisi ile sokak hayvanlarının beslenme ihtiyacını yönetiyoruz. 
+                        Teknoloji ve şefkatin kesiştiği noktada, daha iyi bir gelecek için.
+                    </p>
+                    
+                    <!-- Newsletter -->
+                    <div class="mb-6">
+    <h4 class="text-white font-semibold mb-3">Bültene Abone Ol</h4>
+    
+    <div class="flex gap-2">
+        <input 
+            id="emailInput"
+            type="email" 
+            placeholder="E-posta adresiniz" 
+            class="flex-grow bg-dark-slate border border-gray-800 text-white px-4 py-2 rounded-lg focus:outline-none focus:border-neon-blue transition-colors"
+        />
+        <button 
+            onclick="aboneOl()"
+            class="bg-neon-blue hover:bg-cyan-600 text-white px-6 py-2 rounded-lg font-semibold transition-colors">
+            Abone Ol
+        </button>
+    </div>
+</div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Hızlı Bağlantılar</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-neon-green transition-colors">Ana Sayfa</a></li>
+                        <li><a href="#nasil-calisir" class="hover:text-neon-green transition-colors">Nasıl Çalışır?</a></li>
+                        <li><a href="#mama-kabi" class="hover:text-neon-green transition-colors">Mama Kabı</a></li>
+                        <li><a href="#tanitim" class="hover:text-neon-green transition-colors">Tanıtım Filmi</a></li>
+                        <li><a href="#misyon-vizyon" class="hover:text-neon-green transition-colors">Misyon & Vizyon</a></li>
+                        <li><a href="#sss" class="hover:text-neon-green transition-colors">SSS</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Yasal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="gizlilik.html" class="hover:text-neon-green transition-colors">Gizlilik Politikası</a></li>
+                        <li><a href="kullanim-kosullari.html" class="hover:text-neon-green transition-colors">Kullanım Koşulları</a></li>
+                        <li><a href="cerez-politikasi.html" class="hover:text-neon-green transition-colors">Çerez Politikası</a></li>
+                        <li><a href="kvkk.html" class="hover:text-neon-green transition-colors">KVKK</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-gray-600">
+                    © 2025 PatiNetwork. Tüm hakları saklıdır.
+                </p>
+                
+                <!-- Social Media -->
+                <div class="flex gap-4">
+                    <a href="https://www.instagram.com/patinetworkk?igsh=MWdlZ3k1M3Q1cndlcw==" target="_blank" rel="noopener" class="w-10 h-10 bg-dark-slate border border-gray-800 rounded-lg flex items-center justify-center hover:border-neon-green hover:bg-neon-green/10 transition-all group">
+                        <svg class="w-5 h-5 text-gray-500 group-hover:text-neon-green transition-colors" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://www.youtube.com/@PatiNetworkk" target="_blank" rel="noopener" class="w-10 h-10 bg-dark-slate border border-gray-800 rounded-lg flex items-center justify-center hover:border-red-500 hover:bg-red-500/10 transition-all group" aria-label="YouTube">
+                        <svg class="w-5 h-5 text-gray-500 group-hover:text-red-500 transition-colors" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.498 6.186a2.998 2.998 0 00-2.114-2.12C19.39 3.75 12 3.75 12 3.75s-7.39 0-9.384.316a2.998 2.998 0 00-2.114 2.12A31.63 31.63 0 000 12c0 1.948.165 3.878.502 5.814a2.998 2.998 0 002.114 2.12C4.61 20.25 12 20.25 12 20.25s7.39 0 9.384-.316a2.998 2.998 0 002.114-2.12A31.63 31.63 0 0024 12c0-1.948-.165-3.878-.502-5.814zM9.75 15.568V8.432L15.818 12 9.75 15.568z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+<script>
+    async function aboneOl() {
+        // Input'taki veriyi alıyoruz
+        const emailDegeri = document.getElementById('emailInput').value;
+
+        if (!emailDegeri) {
+            alert("Lütfen geçerli bir e-posta giriniz.");
+            return;
+        }
+
+        try {
+            // Backend'e gönderiyoruz
+            const response = await fetch('/abone-ol', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email: emailDegeri })
+            });
+
+            const sonuc = await response.json();
+            
+            // Kullanıcıya mesaj göster
+            alert(sonuc.mesaj);
+
+            // Başarılıysa kutuyu temizle
+            if(response.ok) {
+                document.getElementById('emailInput').value = '';
+            }
+
+        } catch (error) {
+            console.error('Hata:', error);
+            alert("Sunucuya bağlanılamadı.");
+        }
+    }
+</script>
+
+            <!-- Download Content -->
+            <div id="download-content" class="login-content" style="display: none;">
+                <h2 class="login-title">Uygulamayı İndir</h2>
+                <div class="store-links">
+                    <a class="store-link store-apple" href="https://www.apple.com/tr/app-store/" target="_blank" rel="noopener" aria-label="App Store'dan indir">
+                        <img class="store-badge" src="https://cihanbuyukakkas.com/wp-content/uploads/2021/04/App-Store-hemen-indir-button-logo-icon-transparan-PNG-gorseli.png" alt="Hemen indirin: App Store" loading="lazy">
+                    </a>
+                    <a class="store-link store-google" href="https://play.google.com/store" target="_blank" rel="noopener" aria-label="Google Play'den indir">
+                        <img class="store-badge" src="https://cihanbuyukakkas.com/wp-content/uploads/2021/04/Google-Play-hemen-indir-button-logo-icon-transparan-PNG-gorseli.png" alt="Google Play'den indir" loading="lazy">
+                    </a>
+                </div>
+                <p class="login-footer">Uygulama üzerinden gönüllü olarak katılabilirsiniz.</p>
+            </div>
+
+            <!-- Forgot Password Form -->
+            <div id="forgot-content" class="login-content" style="display: none;">
+                <div class="forgot-icon">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="#00B4D8" stroke-width="1.5"/>
+                        <rect x="8" y="11" width="8" height="7" rx="1" stroke="#00B4D8" stroke-width="1.5"/>
+                        <path d="M10 11V9C10 7.89543 10.8954 7 12 7C13.1046 7 14 7.89543 14 9V11" stroke="#00B4D8" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                
+                <h2 class="login-title">Giriş Yaparken Sorun mu Yaşıyorsun?</h2>
+                <p class="forgot-description">E-posta adresini gir ve hesabına yeniden girebilmen için sana bir bağlantı gönderelim.</p>
+                
+                <form id="forgot-form" class="login-form">
+                    <div class="form-group">
+                        <input type="text" id="forgot-contact" name="contact" placeholder="E-posta" required>
+                    </div>
+                    
+                    <button type="submit" class="login-btn">Giriş Bağlantısı Gönder</button>
+                </form>
+                
+                <p class="login-footer"><a href="#login" id="back-to-login">Girişe Geri Dön</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p class="cookie-text">
+                "Tümünü kabul et" seçeneğine tıklayarak, işlevsel, analitik ve reklam amaçlı çerezlerin cihazınızda saklanmasını kabul etmiş olursunuz.
+            </p>
+            <div class="cookie-buttons">
+                <button id="cookie-reject" class="cookie-btn cookie-reject">Tümünü reddedin</button>
+                <button id="cookie-accept" class="cookie-btn cookie-accept">Tümünü kabul et</button>
+            </div>
+        </div>
+    </div>
+    <script>
+document.getElementById('contactForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const formData = new FormData(this);
+    const data = Object.fromEntries(formData.entries());
+    
+    try {
+        const response = await fetch('/iletisim', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+        });
+        
+        const result = await response.json();
+        alert('Harika! ' + result.message);
+        this.reset(); // Formu temizle
+        
+    } catch (error) {
+        alert('Bir hata oluştu, lütfen tekrar dene.');
+    }
+});
+</script>
+</html>

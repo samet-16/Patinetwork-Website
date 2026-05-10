@@ -25,5 +25,5 @@ Projeyi kendi bilgisayarınızda (lokal ortamda) çalıştırmak için aşağıd
 
 ### 1. Projeyi Klonlayın
 ```bash
-git clone [https://github.com/KULLANICI_ADINIZ/PatiNetwork-Website.git](https://github.com/KULLANICI_ADINIZ/PatiNetwork-Website.git)
+git clone https://github.com/samet-16/Patinetwork-Website.git
 cd PatiNetwork-Website
